@@ -1,0 +1,6 @@
+group,whisker_high,q3,median,q1,whisker_low
+Full Model,45.0464,42.9807,41.9732,41.3683,39.1274
+w/o Importance-Aware Attention,51.3523,48.8516,47.6865,46.4539,44.0623
+w/o Cross-Modal Relation Graph,48.8152,47.2956,45.9871,44.9952,42.2876
+w/o Prediction Compensation Branch,46.6702,45.1430,44.5753,43.9521,42.5437
+Wind-Speed Only (Single Modality),54.6854,51.4276,50.4492,48.3236,47.0470

@@ -1,0 +1,4 @@
+numpy
+scipy      # checks.py
+pymupdf    # extract_figure_points.py, make_overlays.py
+matplotlib # make_overlays.py

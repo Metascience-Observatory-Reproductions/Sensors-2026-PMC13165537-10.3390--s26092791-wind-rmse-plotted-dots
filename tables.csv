@@ -1,0 +1,119 @@
+table,row,column,text
+Table 3,Persistence,MAE ↓,52.31 ± 1.15
+Table 3,Persistence,RMSE ↓,71.84 ± 1.56
+Table 3,Persistence,MAPE (%) ↓,18.26 ± 0.42
+Table 3,Persistence,R2↑,0.842 ± 0.012
+Table 3,Persistence,Inference Time (ms) ↓,0.01 ± 0.00
+Table 3,ARIMA,MAE ↓,47.95 ± 0.98
+Table 3,ARIMA,RMSE ↓,66.27 ± 1.34
+Table 3,ARIMA,MAPE (%) ↓,16.03 ± 0.38
+Table 3,ARIMA,R2↑,0.861 ± 0.010
+Table 3,ARIMA,Inference Time (ms) ↓,3.42 ± 0.12
+Table 3,SVR,MAE ↓,44.18 ± 0.85
+Table 3,SVR,RMSE ↓,61.74 ± 1.12
+Table 3,SVR,MAPE (%) ↓,14.92 ± 0.35
+Table 3,SVR,R2↑,0.879 ± 0.008
+Table 3,SVR,Inference Time (ms) ↓,15.18 ± 0.45
+Table 3,RF,MAE ↓,41.63 ± 0.76
+Table 3,RF,RMSE ↓,58.20 ± 1.05
+Table 3,RF,MAPE (%) ↓,13.57 ± 0.28
+Table 3,RF,R2↑,0.892 ± 0.007
+Table 3,RF,Inference Time (ms) ↓,21.65 ± 0.62
+Table 3,GBDT,MAE ↓,39.74 ± 0.68
+Table 3,GBDT,RMSE ↓,55.11 ± 0.92
+Table 3,GBDT,MAPE (%) ↓,12.98 ± 0.24
+Table 3,GBDT,R2↑,0.903 ± 0.006
+Table 3,GBDT,Inference Time (ms) ↓,25.84 ± 0.78
+Table 3,LSTM,MAE ↓,36.28 ± 0.62
+Table 3,LSTM,RMSE ↓,50.67 ± 0.84
+Table 3,LSTM,MAPE (%) ↓,11.42 ± 0.21
+Table 3,LSTM,R2↑,0.921 ± 0.005
+Table 3,LSTM,Inference Time (ms) ↓,52.37 ± 1.34
+Table 3,GRU,MAE ↓,35.91 ± 0.58
+Table 3,GRU,RMSE ↓,49.88 ± 0.79
+Table 3,GRU,MAPE (%) ↓,11.15 ± 0.19
+Table 3,GRU,R2↑,0.924 ± 0.005
+Table 3,GRU,Inference Time (ms) ↓,48.12 ± 1.22
+Table 3,TCN,MAE ↓,34.75 ± 0.52
+Table 3,TCN,RMSE ↓,48.06 ± 0.71
+Table 3,TCN,MAPE (%) ↓,10.87 ± 0.16
+Table 3,TCN,R2↑,0.931 ± 0.004
+Table 3,TCN,Inference Time (ms) ↓,38.96 ± 0.95
+Table 3,Transformer,MAE ↓,33.62 ± 0.48
+Table 3,Transformer,RMSE ↓,46.91 ± 0.65
+Table 3,Transformer,MAPE (%) ↓,10.24 ± 0.14
+Table 3,Transformer,R2↑,0.938 ± 0.004
+Table 3,Transformer,Inference Time (ms) ↓,74.23 ± 1.86
+Table 3,Proposed Method,MAE ↓,30.48 ± 0.35 ***
+Table 3,Proposed Method,RMSE ↓,42.37 ± 0.52 ***
+Table 3,Proposed Method,MAPE (%) ↓,9.16 ± 0.11 **
+Table 3,Proposed Method,R2↑,0.957 ± 0.003 ***
+Table 3,Proposed Method,Inference Time (ms) ↓,105.58 ± 2.45
+Table 4,1-step LSTM,MAE ↓,28.64
+Table 4,1-step LSTM,RMSE ↓,39.85
+Table 4,1-step LSTM,MAPE (%) ↓,8.72
+Table 4,1-step LSTM,R2↑,0.962
+Table 4,1-step Transformer,MAE ↓,27.91
+Table 4,1-step Transformer,RMSE ↓,38.77
+Table 4,1-step Transformer,MAPE (%) ↓,8.35
+Table 4,1-step Transformer,R2↑,0.966
+Table 4,1-step Proposed Method,MAE ↓,25.13
+Table 4,1-step Proposed Method,RMSE ↓,35.42
+Table 4,1-step Proposed Method,MAPE (%) ↓,7.41
+Table 4,1-step Proposed Method,R2↑,0.974
+Table 4,3-step LSTM,MAE ↓,33.75
+Table 4,3-step LSTM,RMSE ↓,46.18
+Table 4,3-step LSTM,MAPE (%) ↓,10.94
+Table 4,3-step LSTM,R2↑,0.938
+Table 4,3-step Transformer,MAE ↓,32.42
+Table 4,3-step Transformer,RMSE ↓,44.63
+Table 4,3-step Transformer,MAPE (%) ↓,10.31
+Table 4,3-step Transformer,R2↑,0.943
+Table 4,3-step Proposed Method,MAE ↓,29.66
+Table 4,3-step Proposed Method,RMSE ↓,41.05
+Table 4,3-step Proposed Method,MAPE (%) ↓,9.12
+Table 4,3-step Proposed Method,R2↑,0.955
+Table 4,6-step LSTM,MAE ↓,39.82
+Table 4,6-step LSTM,RMSE ↓,54.73
+Table 4,6-step LSTM,MAPE (%) ↓,13.87
+Table 4,6-step LSTM,R2↑,0.912
+Table 4,6-step Transformer,MAE ↓,38.57
+Table 4,6-step Transformer,RMSE ↓,52.94
+Table 4,6-step Transformer,MAPE (%) ↓,13.02
+Table 4,6-step Transformer,R2↑,0.918
+Table 4,6-step Proposed Method,MAE ↓,35.21
+Table 4,6-step Proposed Method,RMSE ↓,48.37
+Table 4,6-step Proposed Method,MAPE (%) ↓,11.48
+Table 4,6-step Proposed Method,R2↑,0.934
+Table 4,12-step LSTM,MAE ↓,46.91
+Table 4,12-step LSTM,RMSE ↓,63.84
+Table 4,12-step LSTM,MAPE (%) ↓,16.75
+Table 4,12-step LSTM,R2↑,0.881
+Table 4,12-step Transformer,MAE ↓,45.38
+Table 4,12-step Transformer,RMSE ↓,61.92
+Table 4,12-step Transformer,MAPE (%) ↓,15.96
+Table 4,12-step Transformer,R2↑,0.889
+Table 4,12-step Proposed Method,MAE ↓,41.27
+Table 4,12-step Proposed Method,RMSE ↓,56.48
+Table 4,12-step Proposed Method,MAPE (%) ↓,14.02
+Table 4,12-step Proposed Method,R2↑,0.907
+Table 5,Full Model,MAE ↓,30.48
+Table 5,Full Model,RMSE ↓,42.37
+Table 5,Full Model,MAPE (%) ↓,9.16
+Table 5,Full Model,R2↑,0.957
+Table 5,w/o Importance-Aware Attention,MAE ↓,33.92
+Table 5,w/o Importance-Aware Attention,RMSE ↓,47.81
+Table 5,w/o Importance-Aware Attention,MAPE (%) ↓,10.87
+Table 5,w/o Importance-Aware Attention,R2↑,0.936
+Table 5,w/o Cross-Modal Relation Graph,MAE ↓,32.75
+Table 5,w/o Cross-Modal Relation Graph,RMSE ↓,45.94
+Table 5,w/o Cross-Modal Relation Graph,MAPE (%) ↓,10.21
+Table 5,w/o Cross-Modal Relation Graph,R2↑,0.942
+Table 5,w/o Prediction Compensation Branch,MAE ↓,31.86
+Table 5,w/o Prediction Compensation Branch,RMSE ↓,44.63
+Table 5,w/o Prediction Compensation Branch,MAPE (%) ↓,9.74
+Table 5,w/o Prediction Compensation Branch,R2↑,0.949
+Table 5,Wind-Speed Only (Single Modality),MAE ↓,36.41
+Table 5,Wind-Speed Only (Single Modality),RMSE ↓,50.28
+Table 5,Wind-Speed Only (Single Modality),MAPE (%) ↓,11.92
+Table 5,Wind-Speed Only (Single Modality),R2↑,0.921

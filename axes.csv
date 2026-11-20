@@ -1,0 +1,132 @@
+figure,page,axis,tick_pt,tick_label
+Figure 4,16,x (Persistence),185.7946,0
+Figure 4,16,x (Persistence),197.1138,200
+Figure 4,16,x (Persistence),208.4330,400
+Figure 4,16,x (Persistence),219.7522,600
+Figure 4,16,x (Persistence),231.0714,800
+Figure 4,16,x (Persistence),242.3906,1000
+Figure 4,16,y (Persistence),141.1157,0
+Figure 4,16,y (Persistence),129.5578,200
+Figure 4,16,y (Persistence),118.0000,400
+Figure 4,16,y (Persistence),106.4421,600
+Figure 4,16,y (Persistence),94.8842,800
+Figure 4,16,y (Persistence),83.3264,1000
+Figure 4,16,x (ARIMA),263.1928,0
+Figure 4,16,x (ARIMA),274.5120,200
+Figure 4,16,x (ARIMA),285.8311,400
+Figure 4,16,x (ARIMA),297.1503,600
+Figure 4,16,x (ARIMA),308.4695,800
+Figure 4,16,x (ARIMA),319.7887,1000
+Figure 4,16,y (ARIMA),141.1157,0
+Figure 4,16,y (ARIMA),129.5578,200
+Figure 4,16,y (ARIMA),118.0000,400
+Figure 4,16,y (ARIMA),106.4421,600
+Figure 4,16,y (ARIMA),94.8842,800
+Figure 4,16,y (ARIMA),83.3264,1000
+Figure 4,16,x (SVR),340.5909,0
+Figure 4,16,x (SVR),351.9101,200
+Figure 4,16,x (SVR),363.2293,400
+Figure 4,16,x (SVR),374.5485,600
+Figure 4,16,x (SVR),385.8677,800
+Figure 4,16,x (SVR),397.1868,1000
+Figure 4,16,y (SVR),141.1157,0
+Figure 4,16,y (SVR),129.5578,200
+Figure 4,16,y (SVR),118.0000,400
+Figure 4,16,y (SVR),106.4421,600
+Figure 4,16,y (SVR),94.8842,800
+Figure 4,16,y (SVR),83.3264,1000
+Figure 4,16,x (RF),417.9890,0
+Figure 4,16,x (RF),429.3082,200
+Figure 4,16,x (RF),440.6274,400
+Figure 4,16,x (RF),451.9466,600
+Figure 4,16,x (RF),463.2657,800
+Figure 4,16,x (RF),474.5850,1000
+Figure 4,16,y (RF),141.1157,0
+Figure 4,16,y (RF),129.5578,200
+Figure 4,16,y (RF),118.0000,400
+Figure 4,16,y (RF),106.4421,600
+Figure 4,16,y (RF),94.8842,800
+Figure 4,16,y (RF),83.3264,1000
+Figure 4,16,x (GBDT),495.3871,0
+Figure 4,16,x (GBDT),506.7064,200
+Figure 4,16,x (GBDT),518.0255,400
+Figure 4,16,x (GBDT),529.3447,600
+Figure 4,16,x (GBDT),540.6639,800
+Figure 4,16,x (GBDT),551.9831,1000
+Figure 4,16,y (GBDT),141.1157,0
+Figure 4,16,y (GBDT),129.5578,200
+Figure 4,16,y (GBDT),118.0000,400
+Figure 4,16,y (GBDT),106.4421,600
+Figure 4,16,y (GBDT),94.8842,800
+Figure 4,16,y (GBDT),83.3264,1000
+Figure 4,16,x (LSTM),185.7946,0
+Figure 4,16,x (LSTM),197.1138,200
+Figure 4,16,x (LSTM),208.4330,400
+Figure 4,16,x (LSTM),219.7522,600
+Figure 4,16,x (LSTM),231.0714,800
+Figure 4,16,x (LSTM),242.3906,1000
+Figure 4,16,y (LSTM),220.6086,0
+Figure 4,16,y (LSTM),209.0507,200
+Figure 4,16,y (LSTM),197.4928,400
+Figure 4,16,y (LSTM),185.9350,600
+Figure 4,16,y (LSTM),174.3771,800
+Figure 4,16,y (LSTM),162.8192,1000
+Figure 4,16,x (GRU),263.1928,0
+Figure 4,16,x (GRU),274.5120,200
+Figure 4,16,x (GRU),285.8311,400
+Figure 4,16,x (GRU),297.1503,600
+Figure 4,16,x (GRU),308.4695,800
+Figure 4,16,x (GRU),319.7887,1000
+Figure 4,16,y (GRU),220.6086,0
+Figure 4,16,y (GRU),209.0507,200
+Figure 4,16,y (GRU),197.4928,400
+Figure 4,16,y (GRU),185.9350,600
+Figure 4,16,y (GRU),174.3771,800
+Figure 4,16,y (GRU),162.8192,1000
+Figure 4,16,x (TCN),340.5909,0
+Figure 4,16,x (TCN),351.9101,200
+Figure 4,16,x (TCN),363.2293,400
+Figure 4,16,x (TCN),374.5485,600
+Figure 4,16,x (TCN),385.8677,800
+Figure 4,16,x (TCN),397.1868,1000
+Figure 4,16,y (TCN),220.6086,0
+Figure 4,16,y (TCN),209.0507,200
+Figure 4,16,y (TCN),197.4928,400
+Figure 4,16,y (TCN),185.9350,600
+Figure 4,16,y (TCN),174.3771,800
+Figure 4,16,y (TCN),162.8192,1000
+Figure 4,16,x (Transformer),417.9890,0
+Figure 4,16,x (Transformer),429.3082,200
+Figure 4,16,x (Transformer),440.6274,400
+Figure 4,16,x (Transformer),451.9466,600
+Figure 4,16,x (Transformer),463.2657,800
+Figure 4,16,x (Transformer),474.5850,1000
+Figure 4,16,y (Transformer),220.6086,0
+Figure 4,16,y (Transformer),209.0507,200
+Figure 4,16,y (Transformer),197.4928,400
+Figure 4,16,y (Transformer),185.9350,600
+Figure 4,16,y (Transformer),174.3771,800
+Figure 4,16,y (Transformer),162.8192,1000
+Figure 4,16,x (Proposed),495.3871,0
+Figure 4,16,x (Proposed),506.7064,200
+Figure 4,16,x (Proposed),518.0255,400
+Figure 4,16,x (Proposed),529.3447,600
+Figure 4,16,x (Proposed),540.6639,800
+Figure 4,16,x (Proposed),551.9831,1000
+Figure 4,16,y (Proposed),220.6086,0
+Figure 4,16,y (Proposed),209.0507,200
+Figure 4,16,y (Proposed),197.4928,400
+Figure 4,16,y (Proposed),185.9350,600
+Figure 4,16,y (Proposed),174.3771,800
+Figure 4,16,y (Proposed),162.8192,1000
+Figure 6,18,y,489.1557,65
+Figure 6,18,y,528.5236,60
+Figure 6,18,y,567.8914,55
+Figure 6,18,y,607.2593,50
+Figure 6,18,y,646.6271,45
+Figure 6,18,y,685.9950,40
+Figure 6,18,x,223.7780,0
+Figure 6,18,x,298.0632,1
+Figure 6,18,x,372.3484,2
+Figure 6,18,x,446.6337,3
+Figure 6,18,x,520.9189,4
